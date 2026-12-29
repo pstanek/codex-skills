@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reframe"
+  short_description: "Nazwij problem językiem danej dziedziny."
+  default_prompt: "$reframe Jak fachowo nazwać ten problem? Przeformułuj mój opis."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reflect"
+  short_description: "Wyciągnij z sesji wnioski dla istniejących skilli."
+  default_prompt: "$reflect Zaproponuj ulepszenia skilli na podstawie tej rozmowy."

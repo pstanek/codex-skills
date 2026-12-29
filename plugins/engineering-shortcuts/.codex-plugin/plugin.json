@@ -1,0 +1,22 @@
+{
+  "name": "engineering-shortcuts",
+  "version": "0.2.0",
+  "description": "25 osobnych skilli do analizy kodu, projektowania, sprawdzania zmian i podsumowania pracy.",
+  "author": {
+    "name": "pstanek"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Engineering Shortcuts",
+    "shortDescription": "Poznaj kod, porównaj rozwiązania i sprawdź postęp.",
+    "longDescription": "Wybierz pojedynczy skill lub połącz kilka w jednej wiadomości. Wyjaśnij działanie kodu i historię decyzji, porównaj warianty architektury, sprawdź skutki uboczne i wróć do przerwanego zadania.",
+    "developerName": "pstanek",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "$engineering-shortcuts:ketchup Podsumuj postęp i otwarte decyzje.",
+      "$engineering-shortcuts:why Skąd wynika obecny limit?",
+      "$engineering-shortcuts:architect Porównaj dwa warianty tej zmiany, bez implementacji."
+    ]
+  }
+}

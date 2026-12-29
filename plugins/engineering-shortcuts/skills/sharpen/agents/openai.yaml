@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sharpen"
+  short_description: "Dopracuj polecenie bez poszerzania zakresu."
+  default_prompt: "$sharpen Dopracuj moje polecenie i dodaj sprawdzalne kryteria odbioru."

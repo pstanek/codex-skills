@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interrogate"
+  short_description: "Znajdź kontrprzykłady i sprawdź zgłoszone błędy."
+  default_prompt: "$interrogate Spróbuj podważyć tę propozycję i oddziel dowody od ryzyk."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Why"
+  short_description: "Odtwórz powody decyzji z historii projektu."
+  default_prompt: "$why Sprawdź, skąd wzięła się ta decyzja. Oddziel ustalenia od hipotez."

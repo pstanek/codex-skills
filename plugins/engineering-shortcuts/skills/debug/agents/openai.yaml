@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debug"
+  short_description: "Odtwórz usterkę i ustal jej przyczynę."
+  default_prompt: "$debug Odtwórz zgłoszony błąd i ustal przyczynę przed zmianą kodu."

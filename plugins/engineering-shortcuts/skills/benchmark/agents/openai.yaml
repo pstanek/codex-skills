@@ -1,0 +1,4 @@
+interface:
+  display_name: "Benchmark"
+  short_description: "Zmierz wydajność w porównywalnych warunkach."
+  default_prompt: "$benchmark Porównaj wydajność przed zmianą i po niej, uwzględniając rozrzut."

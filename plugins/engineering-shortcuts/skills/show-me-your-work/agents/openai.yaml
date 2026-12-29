@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show Me Your Work"
+  short_description: "Zestaw decyzje, uzasadnienia, dowody i wyniki."
+  default_prompt: "$show-me-your-work Zestaw najważniejsze decyzje, ich uzasadnienie i potwierdzone wyniki."

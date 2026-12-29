@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarm"
+  short_description: "Podziel zadanie i połącz wyniki równoległej pracy."
+  default_prompt: "$swarm Rozdziel niezależne części zadania i sprawdź połączony wynik."

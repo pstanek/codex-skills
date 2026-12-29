@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recall"
+  short_description: "Odtwórz stan wcześniejszych prac nad tematem."
+  default_prompt: "$recall Sprawdź, na czym skończyliśmy pracę nad tym tematem."

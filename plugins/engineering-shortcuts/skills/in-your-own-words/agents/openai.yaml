@@ -1,0 +1,4 @@
+interface:
+  display_name: "In Your Own Words"
+  short_description: "Sprawdź, czy dobrze rozumiemy zadanie."
+  default_prompt: "$in-your-own-words Powiedz własnymi słowami, co chcę osiągnąć i co zostaje poza zakresem."

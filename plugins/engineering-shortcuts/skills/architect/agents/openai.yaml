@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architect"
+  short_description: "Porównaj warianty architektury przed zmianą."
+  default_prompt: "$architect Porównaj dwa warianty tej zmiany i uzasadnij wybór, bez implementacji."

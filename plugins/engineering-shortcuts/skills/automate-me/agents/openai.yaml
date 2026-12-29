@@ -1,0 +1,4 @@
+interface:
+  display_name: "Automate Me"
+  short_description: "Zaprojektuj skill na podstawie stylu pracy."
+  default_prompt: "$automate-me Przygotuj szkic osobistego skilla na podstawie podanych przykładów."

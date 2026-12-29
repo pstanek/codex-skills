@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec"
+  short_description: "Przygotuj specyfikację wybranego rozwiązania."
+  default_prompt: "$spec Przygotuj szkic specyfikacji w rozmowie, bez zmian w kodzie."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Correct"
+  short_description: "Znajdź źródło powtarzających się pomyłek."
+  default_prompt: "$correct Co agent robi błędnie po raz kolejny i jak można temu zapobiec?"

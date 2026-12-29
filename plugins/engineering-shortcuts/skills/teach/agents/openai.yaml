@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teach"
+  short_description: "Poznaj mechanizm na przykładzie z projektu."
+  default_prompt: "$teach Wytłumacz mi ten mechanizm na przykładzie i pokaż przypadek brzegowy."

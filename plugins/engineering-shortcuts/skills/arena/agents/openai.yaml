@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arena"
+  short_description: "Porównaj konkurencyjne propozycje rozwiązania."
+  default_prompt: "$arena Porównaj propozycje dla tego samego zadania i uzasadnij wybór."

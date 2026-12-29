@@ -1,0 +1,4 @@
+interface:
+  display_name: "How"
+  short_description: "Prześledź działanie mechanizmu w kodzie."
+  default_prompt: "$how Pokaż, jak ta funkcja działa od wejścia do wyniku."

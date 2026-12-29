@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify"
+  short_description: "Sprawdź wynik na rzeczywistej ścieżce użytkownika."
+  default_prompt: "$verify Sprawdź zachowanie tej funkcji i wskaż, czego nie udało się potwierdzić."

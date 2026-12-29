@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blast Radius"
+  short_description: "Sprawdź skutki uboczne poza zmienionym kodem."
+  default_prompt: "$blast-radius Sprawdź, co ta zmiana może zepsuć w innych częściach aplikacji."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TDD"
+  short_description: "Odtwórz błąd w teście przed naprawą."
+  default_prompt: "$tdd Napisz test odtwarzający ten błąd i pokaż, dlaczego nie przechodzi."

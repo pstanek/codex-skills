@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bro"
+  short_description: "Uprość ostatnią odpowiedź bez utraty sensu."
+  default_prompt: "$bro Powiedz to prościej i zachowaj najważniejsze zastrzeżenia."

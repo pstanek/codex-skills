@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ketchup"
+  short_description: "Sprawdź postęp od swojej ostatniej wiadomości."
+  default_prompt: "$ketchup Co zmieniło się od mojej ostatniej wiadomości i co czeka na moją decyzję?"

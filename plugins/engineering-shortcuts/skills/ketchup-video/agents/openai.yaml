@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ketchup Video"
+  short_description: "Przygotuj krótki film z podsumowaniem postępu."
+  default_prompt: "$ketchup-video Pokaż postępy w krótkim filmie i wypisz decyzje w tekście."

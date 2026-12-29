@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verification Writing"
+  short_description: "Opracuj powtarzalną procedurę weryfikacji aplikacji."
+  default_prompt: "$verification-writing Opracuj dla tego projektu procedurę weryfikacji najważniejszych ścieżek."
